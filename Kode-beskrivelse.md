@@ -32,8 +32,8 @@ Ja: Sletter listen og lukker overlay
 Nej: Lukker overlay
 
 ### addList
-`Åbner et overlay`
-`Et tekstfelt, hvor man kan skrive navnet på listen`
-`2 knapper, som man kan trykke på`
-`Ok: Tilføjer listen og bliver gemt`
-`Cancel: Lukker overlay, uden at oprette en liste`
+1. Åbner et overlay
+1. Et tekstfelt, hvor man kan skrive navnet på listen
+1. 2 knapper, som man kan trykke på
+1. Ok: Tilføjer listen og bliver gemt
+1. Cancel: Lukker overlay, uden at oprette en liste
