@@ -3,33 +3,33 @@ Funktioner, variabler og data struktur
 ## Flowcharts:
 Link til min Figjam: [Tryk her](https://www.figma.com/board/g7fVRziBiHadI4UXNITkOk/Untitled?node-id=0-1&t=CN7vP1urKzKWnaz7-1)
 
-
+## Loading Page
 
 ## Start Page
 ### mainPage
-Burger menu som åbner et overlay til dark/light mode
-Hvis der er mindst en liste: Viser listerne med et edit og trash ikon
-ellers: Vises en tekst, hvor der står "Du har ingen lister oprettet".
-Et plus til at lave en liste
+1. Burger menu som åbner et overlay til dark/light mode
+1. Hvis der er mindst en liste: Viser listerne med et edit og trash ikon
+1. ellers: Vises en tekst, hvor der står "Du har ingen lister oprettet".
+1. Et plus til at lave en liste
 
 ### burgerMenu
-Åbner et overlay
-Der skal være en knap, som skal switch alt efter om man har dark eller light mode
+1. Åbner et overlay
+1. Der skal være en knap, som skal switch alt efter om man har dark eller light mode
 
 ### edit
-Åbner et overlay
-Lille tekst med information om hvad der sker
-Et tekstfelt, hvor man kan ændre navnet
-2 knapper, som man kan trykke på
-Ja: Lukker overlay og ændre list navnet til det man har skrevet
-Nej: Lukker overlay
+1. Åbner et overlay
+1. Lille tekst med information om hvad der sker
+1. Et tekstfelt, hvor man kan ændre navnet
+1. 2 knapper, som man kan trykke på
+1. Ja: Lukker overlay og ændre list navnet til det man har skrevet
+1. Nej: Lukker overlay
 
 ### delete
-Åbner et overlay
-Lille tekst med information om hvad det er
-2 knapper, som man kan trykke på
-Ja: Sletter listen og lukker overlay
-Nej: Lukker overlay
+1. Åbner et overlay
+1. Lille tekst med information om hvad det er
+1. 2 knapper, som man kan trykke på
+1. Ja: Sletter listen og lukker overlay
+1. Nej: Lukker overlay
 
 ### addList
 1. Åbner et overlay
