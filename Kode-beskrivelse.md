@@ -8,8 +8,8 @@ Link til min Figjam: [Tryk her](https://www.figma.com/board/g7fVRziBiHadI4UXNITk
 ## Start Page
 ### mainPage
 Burger menu som åbner et overlay til dark/light mode
-Hvis der er nogle lister, så bliver alle listerne vist
-Hvis der ikke er nogle lister, så er der en tekst "Du har ingen lister pt."
+Hvis der er mindst en liste: Viser listerne med et edit og trash ikon
+ellers: Vises en tekst, hvor der står "Du har ingen lister oprettet".
 Et plus til at lave en liste
 
 ### burgerMenu
